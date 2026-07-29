@@ -1,0 +1,27 @@
+2026/07/29 16:02:50 Received {c4 n5 {"type":"init","node_id":"n5","node_ids":["n1","n2","n3","n4","n5"],"msg_id":1}}
+2026/07/29 16:02:50 Node n5 initialized
+2026/07/29 16:02:50 Sent {"src":"n5","dest":"c4","body":{"in_reply_to":1,"type":"init_ok"}}
+2026/07/29 16:02:50 Received {c10 n5 {"echo":"Please echo 34","type":"echo","msg_id":1}}
+2026/07/29 16:02:50 Sent {"src":"n5","dest":"c10","body":{"echo":"Please echo 34","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:02:55 Received {c15 n5 {"echo":"Please echo 120","type":"echo","msg_id":1}}
+2026/07/29 16:02:55 Sent {"src":"n5","dest":"c15","body":{"echo":"Please echo 120","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:00 Received {c20 n5 {"echo":"Please echo 58","type":"echo","msg_id":1}}
+2026/07/29 16:03:00 Sent {"src":"n5","dest":"c20","body":{"echo":"Please echo 58","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:05 Received {c25 n5 {"echo":"Please echo 74","type":"echo","msg_id":1}}
+2026/07/29 16:03:05 Sent {"src":"n5","dest":"c25","body":{"echo":"Please echo 74","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:10 Received {c30 n5 {"echo":"Please echo 76","type":"echo","msg_id":1}}
+2026/07/29 16:03:10 Sent {"src":"n5","dest":"c30","body":{"echo":"Please echo 76","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:15 Received {c35 n5 {"echo":"Please echo 116","type":"echo","msg_id":1}}
+2026/07/29 16:03:15 Sent {"src":"n5","dest":"c35","body":{"echo":"Please echo 116","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:20 Received {c40 n5 {"echo":"Please echo 33","type":"echo","msg_id":1}}
+2026/07/29 16:03:20 Sent {"src":"n5","dest":"c40","body":{"echo":"Please echo 33","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:25 Received {c45 n5 {"echo":"Please echo 116","type":"echo","msg_id":1}}
+2026/07/29 16:03:25 Sent {"src":"n5","dest":"c45","body":{"echo":"Please echo 116","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:30 Received {c50 n5 {"echo":"Please echo 9","type":"echo","msg_id":1}}
+2026/07/29 16:03:30 Sent {"src":"n5","dest":"c50","body":{"echo":"Please echo 9","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:35 Received {c55 n5 {"echo":"Please echo 38","type":"echo","msg_id":1}}
+2026/07/29 16:03:35 Sent {"src":"n5","dest":"c55","body":{"echo":"Please echo 38","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:40 Received {c60 n5 {"echo":"Please echo 72","type":"echo","msg_id":1}}
+2026/07/29 16:03:40 Sent {"src":"n5","dest":"c60","body":{"echo":"Please echo 72","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
+2026/07/29 16:03:45 Received {c65 n5 {"echo":"Please echo 62","type":"echo","msg_id":1}}
+2026/07/29 16:03:45 Sent {"src":"n5","dest":"c65","body":{"echo":"Please echo 62","in_reply_to":1,"msg_id":1,"type":"echo_ok"}}
